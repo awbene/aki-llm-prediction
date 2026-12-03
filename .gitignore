@@ -1,0 +1,16 @@
+# Never commit data, model weights or results derived from patient data
+*.csv
+*.xlsx
+*.parquet
+*.json
+!.zenodo.json
+*.safetensors
+*.bin
+*.pt
+results/
+figures/
+data/
+adapters/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

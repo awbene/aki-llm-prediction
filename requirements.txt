@@ -1,0 +1,20 @@
+# Python 3.10
+pandas==2.3.3
+numpy==2.2.6
+scipy==1.15.3
+statsmodels==0.14.6
+scikit-learn==1.6.1
+xgboost==3.2.0
+matplotlib==3.10.8
+seaborn==0.13.2
+statannotations==0.7.2
+lifelines==0.30.0
+polars==1.44.2
+pyarrow==23.0.0
+openpyxl==3.1.5
+# fine-tuning and inference (CUDA GPU)
+torch==2.10.0
+transformers==5.0.0
+peft==0.18.1
+accelerate==1.12.0
+datasets==4.5.0

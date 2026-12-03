@@ -1,0 +1,44 @@
+{
+  "title": "Fine-tuned language models predicting acute kidney injury from structured data: analysis code",
+  "upload_type": "software",
+  "license": "MIT",
+  "description": "Analysis code for Marahrens B, Dettenborn J, Safi W, Ritter O, Patschan D, Erfurt S. Fine-Tuned Language Models Predicting Acute Kidney Injury from Structured Data (Kidney International Reports, submitted): cohort construction, text serialization, LoRA fine-tuning of three small open-weight language models, semi-synthetic simulation, comparator models and all statistical analyses. Code only; no patient data or model weights.",
+  "creators": [
+    {
+      "name": "Marahrens, Benedikt",
+      "affiliation": "University Clinics Brandenburg, Internal Medicine 1, Brandenburg, Germany"
+    },
+    {
+      "name": "Dettenborn, Johanna",
+      "affiliation": "University Clinics Brandenburg, Internal Medicine 1, Brandenburg, Germany"
+    },
+    {
+      "name": "Safi, Wajima",
+      "affiliation": "University Clinics Brandenburg, Internal Medicine 1, Brandenburg, Germany"
+    },
+    {
+      "name": "Ritter, Oliver",
+      "affiliation": "University Clinics Brandenburg, Internal Medicine 1, Brandenburg, Germany"
+    },
+    {
+      "name": "Patschan, Daniel",
+      "affiliation": "University Clinics Brandenburg, Internal Medicine 1, Brandenburg, Germany"
+    },
+    {
+      "name": "Erfurt, Stefan",
+      "affiliation": "University Clinics Brandenburg, Internal Medicine 1, Brandenburg, Germany"
+    }
+  ],
+  "keywords": [
+    "acute kidney injury",
+    "large language model",
+    "LoRA",
+    "machine learning",
+    "risk prediction",
+    "class imbalance",
+    "simulation",
+    "MIMIC",
+    "eICU"
+  ],
+  "language": "eng"
+}
