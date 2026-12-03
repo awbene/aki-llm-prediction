@@ -1,5 +1,7 @@
 # Fine-tuned language models predicting acute kidney injury from structured data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24789315.svg)](https://doi.org/10.5281/zenodo.24789315)
+
 Analysis code for:
 
 > Marahrens B, Dettenborn J, Safi W, Ritter O, Patschan D, Erfurt S. *Fine-Tuned Language Models Predicting Acute
@@ -73,8 +75,12 @@ German code comments from the original development.
 
 ## How to cite
 
-Please cite the article above. To cite this code, use the archived release on Zenodo (DOI to be added with the first
-release); GitHub's "Cite this repository" button uses `CITATION.cff`.
+Please cite the article above. To cite this code, use the archived release on Zenodo:
+
+* Version used in the submitted manuscript (v1.0.0): https://doi.org/10.5281/zenodo.24789316
+* All versions (always resolves to the latest): https://doi.org/10.5281/zenodo.24789315
+
+GitHub's "Cite this repository" button uses `CITATION.cff`.
 
 ## License
 
